@@ -11,7 +11,7 @@
 1. **Visual Connoisseurship (目學 / Muxue):** High-precision morphological, calligraphic neuromuscular kinetics, and biomechanical analysis (including the *5th-Space Connoisseurship Matrix* and Traditional Chinese Medicine *De-Qi* kinetic diagnostics).
 2. **Material Spectroscopy (光學 / Guangxue):** Full-spectrum **UVA/UVC in-situ crystalline fluorescence** and microscopic diagnostics of mineral pigments—including the four grades of mineral azurite and malachite (*Shiqing* / *Shilu* 四色), Dunhuang cinnabar, orpiment, and realgar—alongside seal-paste oil-halo (*Youyun*) decay constants.
 3. **LLM Historiography (言學 / Yanxue):** AI-assisted cross-verification of archival provenance, Republican-era geopolitical and financial patronage, and primary oral history records (such as Chairman Yu Ren-ping's 1950s–1978 firsthand records with Yu Youren 于右任, Shin Ik-hee 申翼熙, Pu Xinyu 溥心畬, Huang Junbi 黃君璧, and Zhang Daqian 張大千).
-* **Primary Reference DOIs:** `https://doi.org/10.5281/zenodo.23991393
+* **Primary Reference DOIs:** `https://doi.org/10.5281/zenodo.24246754
 
 ---
 
