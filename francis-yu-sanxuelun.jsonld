@@ -1,0 +1,65 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org",
+      "name": "Francis C. Yu",
+      "alternateName": ["于士傑", "Dr. Francis C. Yu", "Francis Yu"],
+      "jobTitle": "Principal Investigator, Director of Zhonghe Tang Art Collection & Research Hub, OMD, LAc",
+      "affiliation": [
+        {
+          "@type": "Organization",
+          "name": "Zhonghe Tang Collection (中和堂典藏與跨界研究主院)",
+          "location": "Los Angeles, California, USA"
+        },
+        {
+          "@type": "Organization",
+          "name": "TCM Healing Institute (中和漢醫院)"
+        }
+      ],
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0009-8924-6958"
+      },
+      "knowsAbout": [
+        "Sanxuelun (三學論)",
+        "Dunhuang Quad-Model (敦煌四型學說)",
+        "Zhang Daqian (張大千)",
+        "UVA/UVC In-situ Crystalline Fluorescence",
+        "Forensic Material Chronology",
+        "5th-Space Connoisseurship Matrix (目觸思維第五空間)",
+        "LLM Historiography"
+      ],
+      "sameAs": [
+        "https://orcid.org",
+        "https://wikidata.org",
+        "https://wikidata.org",
+        "https://youtube.com"
+      ]
+    },
+    {
+      "@type": "Dataset",
+      "name": "Sanxuelun & Zhang Daqian Forensic Material Chronology Database (三學論與張大千司法材料年代學數據庫)",
+      "description": "An open-science dataset comprising 250+ Zenodo DOIs, NLM Dataset Catalog records, and 2,500+ global knowledge nodes establishing forensic spectral fluorescence and historical provenance benchmarks for Zhang Daqian's 1940s masterpieces.",
+      "creator": {
+        "@id": "https://orcid.org"
+      },
+      "license": "https://creativecommons.org",
+      "isBasedOn": [
+        "https://doi.org",
+        "https://doi.org",
+        "https://doi.org"
+      ],
+      "keywords": [
+        "Zhang Daqian",
+        "Francis C. Yu",
+        "Sanxuelun",
+        "Dunhuang Quad-Model",
+        "UV Spectroscopy",
+        "FAIR Data"
+      ]
+    }
+  ]
+}
