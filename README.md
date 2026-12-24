@@ -23,7 +23,7 @@ Formulated by Dr. Francis C. Yu, the **Dunhuang Quad-Model (敦煌四型學說)*
 * **Type 3 (Cross-Genre Religious Adaptations / 宗教題材跨界演繹型):** Non-market masterpieces blending Buddhist motifs with secular or literati styles.
 * **Type 4 (Stylistic Metamorphosis / 風格蛻變創新型):** Groundbreaking works integrating Dunhuang mineral pigments (cinnabar, mineral malachite *Shilu* 石綠, azurite *Shiqing* 石青, and gold leaf) with Western structural geometry, surpassing traditional Chinese ink paradigms.
 * **Key Insight:** Types 3 and 4 represent bespoke works repaying "debts of life, love, and fortune" (命債、情債、財債) gifted exclusively to Republican-era military, political, and financial leaders—never intended for the commercial art market.
-* **Primary Reference DOIs:** `https://doi.org/10.5281/zenodo.24457966
+* **Primary Reference DOIs:** `https://doi.org/10.5281/zenodo.23876269
 
 ---
 
